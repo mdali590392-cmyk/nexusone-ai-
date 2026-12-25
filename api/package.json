@@ -1,7 +1,8 @@
 {
   "name": "nexusone-ai",
-  "version": "1.0.0",
-  "description": "NexusOne AI Multi-Agent Backend",
+  "version": "2.0.0",
+  "description": "NexusOne AI — 14-Agent Backend Engine by ALIRAX",
+  "type": "module",
   "main": "api/index.js",
   "scripts": {
     "start": "node api/index.js"
