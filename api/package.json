@@ -1,11 +1,13 @@
 {
   "name": "nexusone-ai",
-  "version": "2.0.0",
+  "version": "2.5.0",
   "description": "NexusOne AI — 14-Agent Backend Engine by ALIRAX",
   "type": "module",
   "main": "api/index.js",
   "scripts": {
     "start": "node api/index.js"
   },
-  "dependencies": {}
+  "dependencies": {
+    "msedge-tts": "^2.1.1"
+  }
 }
